@@ -1,0 +1,50 @@
+[
+    {
+        "role": "user",
+        "content": "hii"
+    },
+    {
+        "role": "assistant",
+        "content": "Ready to tackle Agentic AI?"
+    },
+    {
+        "role": "user",
+        "content": "what is Agentic AI?"
+    },
+    {
+        "role": "assistant",
+        "content": "Agentic AI refers to Artificial Intelligence that can make decisions, adapt to new situations, and interact with its environment in a flexible and intelligent way."
+    },
+    {
+        "role": "user",
+        "content": "what is 250 * 40 ?"
+    },
+    {
+        "role": "assistant",
+        "content": "The answer is 10000"
+    },
+    {
+        "role": "user",
+        "content": "hello"
+    },
+    {
+        "role": "assistant",
+        "content": "Hello! Back to Agentic AI?"
+    },
+    {
+        "role": "user",
+        "content": "what is my name?"
+    },
+    {
+        "role": "assistant",
+        "content": "I don't know your name. We just started our conversation about Agentic AI."
+    },
+    {
+        "role": "user",
+        "content": "hello"
+    },
+    {
+        "role": "assistant",
+        "content": "Hello! We can start a new conversation if you'd like. What's on your mind?"
+    }
+]
